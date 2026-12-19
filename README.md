@@ -5,13 +5,15 @@
 We prove Conjecture 1 of Zhang, Ying and Schmid (Quantifiers and witnesses for the nonclassicality of measurements and of states, Section 4.3, p. 10, arXiv:2504.02944v3). Every nonclassical finite-outcome POVM in finite dimension admits a strictly violated noncontextuality inequality with finitely many preparations, retaining all linear preparation and effect identities. If the response polytope has k vertices whose linear span has dimension r, at most d²(k−r)+1 pure preparations suffice in Hilbert dimension d. The bound follows from convex feasibility in the space of linear lifts of the Born map. Flag-convexification transfers the construction to finite collections of measurements.
 
 - PDF: [frozen public file](paper.pdf)
+- DOI: [https://doi.org/10.5281/zenodo.25415224](https://doi.org/10.5281/zenodo.25415224)
+- Concept DOI: [https://doi.org/10.5281/zenodo.25415223](https://doi.org/10.5281/zenodo.25415223)
 - License: CC-BY-4.0
 - Version: 2
 - Mathesis record: [zhang-ying-schmid-finite-preparation-certification](https://mathesis-omega-research.apps.chrono-ai.fun/papers/zhang-ying-schmid-finite-preparation-certification?version=2)
 
 ## How to cite
 
-Haobo Ma, Wenlin Zhang (2026). A finite preparation bound for Zhang, Ying and Schmid's nonclassicality conjecture. Mathesis, version 2. https://mathesis-omega-research.apps.chrono-ai.fun/papers/zhang-ying-schmid-finite-preparation-certification?version=2
+Haobo Ma, Wenlin Zhang (2026). A finite preparation bound for Zhang, Ying and Schmid's nonclassicality conjecture. Mathesis, version 2. https://doi.org/10.5281/zenodo.25415224
 
 ## Statement progress
 
