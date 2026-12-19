@@ -1,0 +1,14 @@
+{
+  "doi": null,
+  "reading": {
+    "en": "https://papers.trureturing.org/10.5281-zenodo.25415223-a-finite-preparation-bound-for-zhang-ying-and-schmid-s-nonclassicality/en/",
+    "zh": "https://papers.trureturing.org/10.5281-zenodo.25415223-a-finite-preparation-bound-for-zhang-ying-and-schmid-s-nonclassicality/zh/"
+  },
+  "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25415223-a-finite-preparation-bound-for-zhang-ying-and-schmid-s-nonclassicality",
+  "schema": "mathesis.materials.v1",
+  "site_url": "https://papers.trureturing.org/10.5281-zenodo.25415223-a-finite-preparation-bound-for-zhang-ying-and-schmid-s-nonclassicality/",
+  "slides": [],
+  "version": 2,
+  "visualizations": [],
+  "work": "zhang-ying-schmid-finite-preparation-certification"
+}

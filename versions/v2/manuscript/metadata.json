@@ -1,0 +1,23 @@
+{
+  "id": "zhang-ying-schmid-finite-preparation-certification",
+  "revision": 2,
+  "problem_ids": [
+    "zhang-ying-schmid"
+  ],
+  "topic": "Finite preparation certification of nonclassical finite-outcome quantum measurements",
+  "title": "A finite preparation bound for Zhang, Ying and Schmid's nonclassicality conjecture",
+  "creators": [
+    {
+      "name": "Haobo Ma",
+      "affiliation": "ChronoAI Pte Ltd, Singapore"
+    },
+    {
+      "name": "Wenlin Zhang",
+      "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore"
+    }
+  ],
+  "abstract": "We prove Conjecture 1 of Zhang, Ying and Schmid (Quantifiers and witnesses for the nonclassicality of measurements and of states, Section 4.3, p. 10, arXiv:2504.02944v3). Every nonclassical finite-outcome POVM in finite dimension admits a strictly violated noncontextuality inequality with finitely many preparations, retaining all linear preparation and effect identities. If the response polytope has k vertices whose linear span has dimension r, at most d²(k−r)+1 pure preparations suffice in Hilbert dimension d. The bound follows from convex feasibility in the space of linear lifts of the Born map. Flag-convexification transfers the construction to finite collections of measurements.",
+  "summary": "Compactness and response-vertex compression give a finite preparation obstruction. Nearest-point separation gives a strict noncontextuality inequality. Helly's theorem gives a bound on the number of pure preparations from the dimension of the affine space of linear lifts.",
+  "license": "cc-by-4.0",
+  "evidence_url": "https://github.com/the-omega-institute/trureturing/blob/5b826473401381d60f84c0102fa3fff96b8903aa/D5/S3/QuantumContext/FinitePreparationCertification.lean"
+}

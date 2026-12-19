@@ -1,0 +1,199 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,booktabs,array}
+\usepackage[margin=1in]{geometry}
+\usepackage[colorlinks=true,allcolors=blue]{hyperref}
+\usepackage{xurl}
+\hypersetup{pdftitle={A finite preparation bound for Zhang, Ying and Schmid's nonclassicality conjecture},pdfauthor={Haobo Ma; Wenlin Zhang},pdfsubject={Noncontextuality inequalities; CC BY 4.0}}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+\newcommand{\R}{\mathbb R}
+\newcommand{\D}{\mathcal D_d}
+\newcommand{\tr}{\operatorname{Tr}}
+\title{A finite preparation bound for Zhang, Ying and\\Schmid's nonclassicality conjecture}
+\author{Haobo Ma\\\small ChronoAI Pte Ltd, Singapore
+\and Wenlin Zhang\\\small National University of Singapore;\\\small ChronoAI Pte Ltd, Singapore}
+\date{17 December 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+We prove Conjecture 1 of Zhang, Ying and Schmid (\emph{Quantifiers and witnesses for the nonclassicality of measurements and of states}, Section~4.3, p.~10, arXiv:2504.02944v3). Every nonclassical finite-outcome POVM in finite dimension admits a strictly violated noncontextuality inequality with finitely many preparations, retaining all linear preparation and effect identities. If the response polytope has $k$ vertices whose linear span has dimension $r$, at most $d^2(k-r)+1$ pure preparations suffice in Hilbert dimension $d$. The bound follows from convex feasibility in the space of linear lifts of the Born map. Flag-convexification transfers the construction to finite collections of measurements.
+\end{abstract}
+
+\section{The question and its operational meaning}
+Zhang, Ying and Schmid conjecture that a nonclassical measurement can always be certified with finitely many preparations through a violated noncontextuality inequality \cite[Section 4.3, Conjecture 1]{ZYS}. We first obtain a finite obstruction: if every finite preparation family has a noncontextual model, then all density matrices have one common model. We then bound the size of a pure preparation family by counting the free parameters in a linear lift of the Born map.
+
+The finite measurement-assignment polytope and its vertex decomposition are established in \cite[Definition 3 and Eqs.~(15)--(18)]{ZYS}. Schmid, Spekkens and Wolfe characterize noncontextual data on specified finite scenarios by linear inequalities \cite[Sections IV A--C]{SSW}. Selby et al. give a linear program whose inputs are finite state and effect families \cite[pp.~1--3]{SWS}. Gitton and Woods use finite inner approximations for a criterion expressed on a reduced space that identifies states with equal projections \cite[Definition 6 and Sections 4.4.2--4.4.3]{GW}. Here the preparation identities are equalities in the original space of Hermitian matrices. Once the identities of the selected procedures are specified, the inequality applies to every noncontextual table satisfying them. Section~4.2 and Appendix~E of \cite{ZYS} illustrate the distinction between this criterion and theory-dependent witnesses.
+
+Let $d,m\geq1$. Write $\D$ for the density matrices on $\mathbb C^d$ and let $M=(M_b)_{b=1}^m$ be a POVM: $M_b\succeq0$ and $\sum_bM_b=I_d$. Define the response polytope
+\begin{equation}\label{eq:P}
+ P_M=\left\{r\in\R^m:\ r_b\geq0,\ \sum_b r_b=1,\quad
+ \sum_b\beta_bM_b=0\ \Longrightarrow\ \sum_b\beta_br_b=0
+ \quad(\beta\in\R^m)\right\}.
+\end{equation}
+For a family $\rho=(\rho_a)_{a\in A}\subset\D$, a real table $p=(p_{ab})$ is \emph{noncontextual} if there are a discrete set $\Lambda$, nonnegative weights $\mu_a(\lambda)$ summing to one for each $a$, and responses $\xi(\lambda)\in P_M$ such that
+\begin{align}
+ p_{ab}&=\sum_{\lambda\in\Lambda}\mu_a(\lambda)\xi_b(\lambda),\label{eq:table}\\
+ \sum_{a\in F}\alpha_a\rho_a=0
+ &\ \Longrightarrow\ \sum_{a\in F}\alpha_a\mu_a(\lambda)=0
+ \quad(\lambda\in\Lambda)\label{eq:prep}
+\end{align}
+for every finite $F\subset A$ and every real coefficient family $(\alpha_a)_{a\in F}$. Sums over arbitrary discrete sets mean summable nonnegative families. This is the normalized-preparation, single-measurement instance of \cite[Definition 1]{ZYS}. The POVM is \emph{classical} if the Born table $p_{\rho b}=\tr(\rho M_b)$, indexed by all $\rho\in\D$, has one such model, as in \cite[Definition 2]{ZYS}.
+
+\begin{theorem}\label{thm:main}
+If $M$ is nonclassical, there exist $n\geq1$, density matrices $\rho_1,\ldots,\rho_n$, real coefficients $w_{ab}$ and a real $c$ such that every noncontextual table $q$ on these preparations obeys
+\begin{equation}\label{eq:ineq}
+ \sum_{a=1}^n\sum_{b=1}^m w_{ab}q_{ab}\leq c,
+ \qquad
+ \sum_{a=1}^n\sum_{b=1}^m w_{ab}\tr(\rho_aM_b)>c.
+\end{equation}
+\end{theorem}
+
+The model constraints use the real linear identities of the chosen procedures. For a finite experiment, these are finite-dimensional relation spaces, so bases suffice to specify them. Since $\tr\rho_a=1$, every preparation relation has $\sum_a\alpha_a=0$ and can be written as an equality between convex mixtures after separating positive and negative coefficients. For effects, adjoining the zero effect allows both nonnegative combinations in a linear identity to be rescaled to convex mixtures, with zero filling any deficit. Its response is zero; normalization fixes the unit response to one. Thus \eqref{eq:ineq} is an operational noncontextuality inequality relative to these identities. Quantum theory supplies its violating realization.
+
+\section{A common finite response set}
+The set $P_M$ is nonempty: for any $\rho_0\in\D$, its Born vector $(\tr(\rho_0M_b))_b$ belongs to $P_M$. It is the intersection of the probability simplex with a linear subspace. Although \eqref{eq:P} lists all relations, a basis of $\{\beta:\sum_b\beta_bM_b=0\}$ gives finitely many equations. Hence $P_M$ is a compact polytope. Let its vertices be $v^1,\ldots,v^k$, with $k\geq1$.
+
+\begin{lemma}\label{lem:compression}
+For every preparation index set $A$ and every table $p$, noncontextuality is equivalent to the existence of weights $t_{ai}\geq0$ satisfying
+\begin{align}
+ \sum_{i=1}^k t_{ai}&=1,&
+ p_{ab}&=\sum_{i=1}^k t_{ai}v^i_b,\label{eq:fixed}\\
+ \sum_{a\in F}\alpha_a\rho_a=0
+ &\ \Longrightarrow\ \sum_{a\in F}\alpha_at_{ai}=0
+ &&(i=1,\ldots,k).\label{eq:fixed-rel}
+\end{align}
+\end{lemma}
+\begin{proof}
+The weights themselves give a model with $\Lambda=\{1,\ldots,k\}$. Conversely, decompose each response in a given model as
+$\xi(\lambda)=\sum_i s_i(\lambda)v^i$, where $s_i(\lambda)\geq0$ and $\sum_i s_i(\lambda)=1$. Choose these coefficients for each $\lambda$, and put
+\[
+ t_{ai}=\sum_{\lambda\in\Lambda}s_i(\lambda)\mu_a(\lambda).
+\]
+These sums exist because $0\leq s_i(\lambda)\mu_a(\lambda)\leq\mu_a(\lambda)$ and $\sum_\lambda\mu_a(\lambda)=1$. Interchanging a finite sum with this summable family gives
+\[
+ \sum_i t_{ai}=\sum_\lambda\mu_a(\lambda)\sum_i s_i(\lambda)=1,
+ \qquad
+ \sum_i v^i_bt_{ai}=\sum_\lambda\xi_b(\lambda)\mu_a(\lambda)=p_{ab}.
+\]
+For each preparation relation, the sum over $a\in F$ is finite and every term is absolutely summable. Consequently,
+\[
+ \sum_{a\in F}\alpha_at_{ai}
+ =\sum_\lambda s_i(\lambda)\sum_{a\in F}\alpha_a\mu_a(\lambda)=0.
+\]
+This is the vertex reduction of \cite[Section IV B]{SSW}, applied to an arbitrary preparation family.
+\end{proof}
+
+\section{From finite models to a global model}
+\begin{lemma}\label{lem:compactness}
+Let $A$ be any index set, with specified preparations $\rho_a$ and a specified table $p_{ab}$. If its restriction to every finite subset of $A$ is noncontextual, then the full table is noncontextual.
+\end{lemma}
+\begin{proof}
+Let $\Delta_k=\{u\in\R^k:u_i\geq0,\sum_i u_i=1\}$ and equip
+$X=\prod_{a\in A}\Delta_k$ with the product topology. This space is compact by the product compactness theorem. For each finite $S\subset A$, impose on $t\in X$ all equations \eqref{eq:fixed} with $a\in S$ and all equations \eqref{eq:fixed-rel} whose preparation relation is supported in $S$. Call the resulting subset $C_S$.
+
+Each equation involves finitely many coordinates of $t$ and is continuous, so $C_S$ is closed, including when there are infinitely many choices of real relation coefficients. By hypothesis and Lemma~\ref{lem:compression}, weights satisfying these equations exist on $S$. Extend them outside $S$ by any fixed element of $\Delta_k$. Hence $C_S$ is nonempty. For finitely many sets $S_1,\ldots,S_\ell$, weights belonging to $C_{S_1\cup\cdots\cup S_\ell}$ belong to each $C_{S_j}$. Thus the closed family $(C_S)$ has the finite-intersection property. Compactness gives a point in $\bigcap_{S\subset A,\ S\text{ finite}}C_S$.
+
+Every reconstruction equation appears in $C_{\{a\}}$, and every finitely supported preparation relation appears in $C_S$ for its support $S$. The resulting weights therefore satisfy \eqref{eq:fixed}--\eqref{eq:fixed-rel} on all of $A$. Lemma~\ref{lem:compression} supplies the required model.
+\end{proof}
+
+Apply this lemma to $A=\D$ and $p_{\rho b}=\tr(\rho M_b)$. If $M$ is nonclassical, its contrapositive gives a finite family whose Born table is not noncontextual. The family is nonempty: the empty table has a model using any vertex of $P_M$.
+
+\section{A strictly violated inequality}
+\begin{proof}[Proof of Theorem~\ref{thm:main}]
+Choose the finite family just obtained and let $p^Q_{ab}=\tr(\rho_aM_b)$. In the finite product $(\Delta_k)^n$, let $K$ consist of all weights satisfying \eqref{eq:fixed-rel}. It is compact and convex, since the relations are linear equalities. It is also nonempty: $t_{ai}=\tr(\rho_a)/k=1/k$ preserves every preparation relation, because taking its trace gives $\sum_a\alpha_a=0$.
+
+The linear map
+\[
+ T:K\longrightarrow\R^{n\times m},\qquad (Tt)_{ab}=\sum_i t_{ai}v^i_b
+\]
+has a compact convex image $C=T(K)$. By Lemma~\ref{lem:compression}, $C$ is exactly the set of noncontextual tables for the chosen preparations. In particular $p^Q\notin C$.
+
+For completeness, strict separation can be seen directly. Use the Euclidean inner product on real tables and choose $q^*\in C$ minimizing $\|p^Q-q\|^2$; compactness gives a minimizer. Put $w=p^Q-q^*\neq0$. For $q\in C$, convexity places $q^*+s(q-q^*)$ in $C$ for $0\leq s\leq1$. Minimality gives
+\[
+ 0\leq\|w-s(q-q^*)\|^2-\|w\|^2
+ =-2s\langle w,q-q^*\rangle+s^2\|q-q^*\|^2.
+\]
+Divide by $s>0$ and let $s\downarrow0$ to obtain
+$\langle w,q-q^*\rangle\leq0$. Therefore, with $c=\langle w,q^*\rangle$,
+\[
+ \langle w,q\rangle\leq c\quad(q\in C),
+ \qquad \langle w,p^Q\rangle-c=\|w\|^2>0.
+\]
+Expanding the inner products in coordinates gives \eqref{eq:ineq}.
+\end{proof}
+
+\section{Consequences and scope}
+\begin{corollary}\label{cor:pure}
+The preparations in Theorem~\ref{thm:main} can be chosen pure.
+\end{corollary}
+\begin{proof}
+Take a finite family with a noncontextuality obstruction and spectrally decompose each of its density matrices,
+$\rho_a=\sum_{j=1}^{r_a}s_{aj}\pi_{aj}$, where $s_{aj}>0$, $\sum_js_{aj}=1$, $r_a\leq d$, and $\pi_{aj}$ is a rank-one density matrix. Keep the finitely many distinct $\pi_{aj}$. If their Born table had weights on the common response vertices, extend the weights to each $\rho_a$ by the same convex mixture. A relation $\sum_a\alpha_a\rho_a=0$ becomes the pure-state relation $\sum_{a,j}\alpha_as_{aj}\pi_{aj}=0$ (combining repeated states). Hence the extended weights preserve all relations and reproduce the original Born table, a contradiction. The pure family is obstructed, and the separation argument applies to it.
+\end{proof}
+
+\begin{corollary}\label{cor:multi}
+Every nonclassical finite collection of finite-outcome POVMs in finite dimension admits certification by finitely many pure preparations and a strictly violated noncontextuality inequality.
+\end{corollary}
+\begin{proof}
+Let the collection be $(M_{b|y})$, with $y=1,\ldots,s$. Form the single flagged POVM $\widetilde M_{b,y}=M_{b|y}/s$. Classicality is preserved by this operation \cite[Proposition 1]{ZYS}. Apply Theorem~\ref{thm:main} and Corollary~\ref{cor:pure} to $\widetilde M$.
+
+To transfer its inequality, a response $r(b|y)$ for the collection becomes $\widetilde r(b,y)=r(b|y)/s$. Conversely, the effect identities
+$\sum_b\widetilde M_{b,y}-\sum_b\widetilde M_{b,y'}=0$
+force every flagged response to have equal marginal mass $1/s$ at each $y$, so multiplication by $s$ gives normalized responses for the collection. Effect identities transform in both directions by the same common scaling; preparation weights are unchanged. Thus tables correspond by $\widetilde q_{a,b,y}=q_{ab|y}/s$. If the flagged inequality has coefficients $\widetilde w_{a,b,y}$ and bound $c$, use coefficients $\widetilde w_{a,b,y}/s$ for the original table. The score and its strict violation are identical.
+\end{proof}
+
+\section{A bound on the preparation count}
+Let $v^1,\ldots,v^k$ be the vertices of $P_M$, let $V:\R^k\to\R^m$ send the $j$th coordinate vector to $v^j$, and write $r=\operatorname{rank}V$.
+
+\begin{theorem}\label{thm:bound}
+For a nonclassical POVM as in Theorem~\ref{thm:main}, a strictly violated noncontextuality inequality exists with at most $d^2(k-r)+1$ pure preparations. Moreover, $k\leq\binom{m}{r-1}$, giving a bound in $d$ and $m$ alone by maximizing $\binom{m}{r-1}-r$ over $1\le r\le m$.
+\end{theorem}
+\begin{proof}
+Let $H$ be the real vector space of Hermitian $d\times d$ matrices, of dimension $d^2$, and set $B(X)=(\tr(XM_b))_b$. Density matrices span $H$. Their images under $B$ belong to $P_M$, so $B(H)\subseteq\operatorname{im}V$. Composing $B$ with a linear right inverse of $V$ on its image gives an element of the affine space $\mathcal A=\{L:H\to\R^k\text{ linear}: V L=B\}$. Differences of lifts are the maps $H\to\ker V$, so $\dim\mathcal A=d^2(k-r)$. Since every column of $V$ sums to one, $\sum_j L_j(X)=\tr X$ for all $X\in H$.
+
+For each pure state $\pi$, the condition $L(\pi)\ge0$ coordinatewise defines a convex subset $C_\pi$ of $\mathcal A$. A finite family $F$ of pure states has a noncontextual Born table exactly when $\bigcap_{\pi\in F}C_\pi\ne\varnothing$. Indeed, a lift in this intersection supplies normalized vertex weights. Conversely, compress any model to the vertices. The weights preserve every real relation in $F$, so they define a linear map on $\operatorname{span}F$ that lifts $B$ there. Choose a complementary subspace in $H$ and lift $B$ on it by the right inverse of $V$. This extends the weights to an element of $\mathcal A$.
+
+By Corollary~\ref{cor:pure}, some finite family has empty intersection. In an affine space of dimension $D=d^2(k-r)$, Helly's theorem gives a subfamily of at most $D+1$ sets with empty intersection. To see the needed finite form, take a minimal empty subfamily; for each member choose a point in all the other members. If there are more than $D+1$ members, these points are affinely dependent. Normalize the positive and negative parts of a dependence to obtain two convex combinations with disjoint index sets and the same value. For each member at least one of these combinations uses only points in that member. Their common value therefore lies in the entire subfamily, a contradiction. Apply the separation argument of Theorem~\ref{thm:main} to the subfamily of preparations.
+
+The affine hull of $P_M$ has dimension $r-1$ because the vertices span $\operatorname{im}V$ and have coordinate sum one. Within this affine hull, only coordinate nonnegativity gives inequalities. At a vertex, the active coordinate equations must span the dual of the direction space. Otherwise a nonzero direction annihilating every active coordinate allows a short segment in both directions inside $P_M$. Choose $r-1$ independent active equations. They uniquely determine that vertex on the affine hull, so there are at most $\binom m{r-1}$ vertices.
+\end{proof}
+
+The bound counts the constraints indexed by preparations for a fixed measurement. It leaves open whether a single family can be optimal along an entire noise path. For a finite collection, the same bound uses the vertices and rank of the flagged POVM in Corollary~\ref{cor:multi}. The weight-based resource and discrimination questions in Sections 4.2 and 8 and Appendix B of \cite{ZYS} have different conclusions.
+
+\paragraph{Formal scope.}
+The Lean declaration \texttt{result} proves Theorem~\ref{thm:main} for positive finite $d,m$, normalized density matrices, all real preparation and effect identities, and summable discrete ontic models. Its auxiliary theorems establish response compression, finite obstruction, and separation. Corollaries~\ref{cor:pure} and~\ref{cor:multi} and the preparation count in Theorem~\ref{thm:bound} have the written proofs above.
+\href{https://github.com/the-omega-institute/trureturing/blob/5b826473401381d60f84c0102fa3fff96b8903aa/D5/S3/QuantumContext/FinitePreparationCertification.lean}{\texttt{FinitePreparationCertification.lean}}
+
+\begin{thebibliography}{9}
+\bibitem{ZYS} Yujie Zhang, Y\`il\`e Y\={i}ng and David Schmid,
+\emph{Quantifiers and witnesses for the nonclassicality of measurements and of states},
+Quantum \textbf{10}, 2180 (2026).
+\href{https://doi.org/10.22331/q-2026-07-30-2180}{doi:10.22331/q-2026-07-30-2180}.
+\href{https://arxiv.org/abs/2504.02944v3}{arXiv:2504.02944v3}.
+\bibitem{SSW} David Schmid, Robert W. Spekkens and Elie Wolfe,
+\emph{All the noncontextuality inequalities for arbitrary prepare-and-measure experiments with respect to any fixed sets of operational equivalences},
+Physical Review A \textbf{97}, 062103 (2018).
+\href{https://doi.org/10.1103/PhysRevA.97.062103}{doi:10.1103/PhysRevA.97.062103}.
+\href{https://arxiv.org/abs/1710.08434v3}{arXiv:1710.08434v3}.
+\bibitem{SWS} John H.~Selby, Elie Wolfe, David Schmid, Ana Bel\'en Sainz and Vinicius P.~Rossi,
+\emph{A linear program for testing nonclassicality and an open-source implementation},
+Phys.\ Rev.\ Lett.\ \textbf{132}, 050202 (2024).
+\href{https://doi.org/10.1103/PhysRevLett.132.050202}{doi:10.1103/PhysRevLett.132.050202}.
+\href{https://arxiv.org/abs/2204.11905v3}{arXiv:2204.11905v3}.
+\bibitem{GW} Victor Gitton and Mischa P.~Woods,
+\emph{Solvable criterion for the contextuality of any prepare-and-measure scenario},
+Quantum \textbf{6}, 732 (2022).
+\href{https://doi.org/10.22331/q-2022-06-07-732}{doi:10.22331/q-2022-06-07-732}.
+\href{https://arxiv.org/abs/2003.06426v4}{arXiv:2003.06426v4}.
+\end{thebibliography}
+\smallskip
+\noindent\small Copyright \copyright\ 2026 Haobo Ma and Wenlin Zhang.
+Licensed under Creative Commons Attribution 4.0 International (CC BY 4.0).
+\end{document}

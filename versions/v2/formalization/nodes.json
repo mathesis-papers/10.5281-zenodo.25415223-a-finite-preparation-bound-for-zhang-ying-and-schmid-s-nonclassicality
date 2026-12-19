@@ -1,0 +1,250 @@
+{
+  "nodes": [
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s1",
+      "contributor": null,
+      "identity": "collected:zhang-ying-schmid-finite-preparation-certification:2:s1",
+      "kind": "paper",
+      "label": "Theorem",
+      "lean_source": {
+        "revision": "5b826473401381d60f84c0102fa3fff96b8903aa",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/5b826473401381d60f84c0102fa3fff96b8903aa/D5/S3/QuantumContext/FinitePreparationCertification.lean"
+      },
+      "lineage": "collected:zhang-ying-schmid-finite-preparation-certification:s1",
+      "macros": {
+        "\\D": "\\mathcal D_d",
+        "\\R": "\\mathbb R",
+        "\\tr": "\\operatorname{Tr}"
+      },
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "zhang-ying-schmid-finite-preparation-certification",
+      "scope": "in_scope",
+      "statement": "If $M$ is nonclassical, there exist $n\\geq1$, density matrices $\\rho_1,\\ldots,\\rho_n$, real coefficients $w_{ab}$ and a real $c$ such that every noncontextual table $q$ on these preparations obeys\n\\begin{equation}\n \\sum_{a=1}^n\\sum_{b=1}^m w_{ab}q_{ab}\\leq c,\n \\qquad\n \\sum_{a=1}^n\\sum_{b=1}^m w_{ab}\\tr(\\rho_aM_b)>c.\n\\end{equation}",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "A finite preparation bound for Zhang, Ying and Schmid's nonclassicality conjecture",
+      "toolchain": null,
+      "version": 2,
+      "work": "zhang-ying-schmid-finite-preparation-certification"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s2",
+      "contributor": null,
+      "identity": "collected:zhang-ying-schmid-finite-preparation-certification:2:s2",
+      "kind": "paper",
+      "label": "Lemma",
+      "lean_source": {
+        "revision": "5b826473401381d60f84c0102fa3fff96b8903aa",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/5b826473401381d60f84c0102fa3fff96b8903aa/D5/S3/QuantumContext/FinitePreparationCertification.lean"
+      },
+      "lineage": "collected:zhang-ying-schmid-finite-preparation-certification:s2",
+      "macros": {
+        "\\D": "\\mathcal D_d",
+        "\\R": "\\mathbb R",
+        "\\tr": "\\operatorname{Tr}"
+      },
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "zhang-ying-schmid-finite-preparation-certification",
+      "scope": "in_scope",
+      "statement": "For every preparation index set $A$ and every table $p$, noncontextuality is equivalent to the existence of weights $t_{ai}\\geq0$ satisfying\n\\begin{align}\n \\sum_{i=1}^k t_{ai}&=1,&\n p_{ab}&=\\sum_{i=1}^k t_{ai}v^i_b,\\\\\n \\sum_{a\\in F}\\alpha_a\\rho_a=0\n &\\ \\Longrightarrow\\ \\sum_{a\\in F}\\alpha_at_{ai}=0\n &&(i=1,\\ldots,k).\n\\end{align}",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "A finite preparation bound for Zhang, Ying and Schmid's nonclassicality conjecture",
+      "toolchain": null,
+      "version": 2,
+      "work": "zhang-ying-schmid-finite-preparation-certification"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s3",
+      "contributor": null,
+      "identity": "collected:zhang-ying-schmid-finite-preparation-certification:2:s3",
+      "kind": "paper",
+      "label": "Lemma",
+      "lean_source": {
+        "revision": "5b826473401381d60f84c0102fa3fff96b8903aa",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/5b826473401381d60f84c0102fa3fff96b8903aa/D5/S3/QuantumContext/FinitePreparationCertification.lean"
+      },
+      "lineage": "collected:zhang-ying-schmid-finite-preparation-certification:s3",
+      "macros": {
+        "\\D": "\\mathcal D_d",
+        "\\R": "\\mathbb R",
+        "\\tr": "\\operatorname{Tr}"
+      },
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "zhang-ying-schmid-finite-preparation-certification",
+      "scope": "in_scope",
+      "statement": "Let $A$ be any index set, with specified preparations $\\rho_a$ and a specified table $p_{ab}$. If its restriction to every finite subset of $A$ is noncontextual, then the full table is noncontextual.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "A finite preparation bound for Zhang, Ying and Schmid's nonclassicality conjecture",
+      "toolchain": null,
+      "version": 2,
+      "work": "zhang-ying-schmid-finite-preparation-certification"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s4",
+      "contributor": null,
+      "identity": "collected:zhang-ying-schmid-finite-preparation-certification:2:s4",
+      "kind": "paper",
+      "label": "Corollary",
+      "lean_source": {
+        "revision": "5b826473401381d60f84c0102fa3fff96b8903aa",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/5b826473401381d60f84c0102fa3fff96b8903aa/D5/S3/QuantumContext/FinitePreparationCertification.lean"
+      },
+      "lineage": "collected:zhang-ying-schmid-finite-preparation-certification:s4",
+      "macros": {
+        "\\D": "\\mathcal D_d",
+        "\\R": "\\mathbb R",
+        "\\tr": "\\operatorname{Tr}"
+      },
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "zhang-ying-schmid-finite-preparation-certification",
+      "scope": "in_scope",
+      "statement": "The preparations in Theorem~\\ref{thm:main} can be chosen pure.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "A finite preparation bound for Zhang, Ying and Schmid's nonclassicality conjecture",
+      "toolchain": null,
+      "version": 2,
+      "work": "zhang-ying-schmid-finite-preparation-certification"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s5",
+      "contributor": null,
+      "identity": "collected:zhang-ying-schmid-finite-preparation-certification:2:s5",
+      "kind": "paper",
+      "label": "Corollary",
+      "lean_source": {
+        "revision": "5b826473401381d60f84c0102fa3fff96b8903aa",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/5b826473401381d60f84c0102fa3fff96b8903aa/D5/S3/QuantumContext/FinitePreparationCertification.lean"
+      },
+      "lineage": "collected:zhang-ying-schmid-finite-preparation-certification:s5",
+      "macros": {
+        "\\D": "\\mathcal D_d",
+        "\\R": "\\mathbb R",
+        "\\tr": "\\operatorname{Tr}"
+      },
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "zhang-ying-schmid-finite-preparation-certification",
+      "scope": "in_scope",
+      "statement": "Every nonclassical finite collection of finite-outcome POVMs in finite dimension admits certification by finitely many pure preparations and a strictly violated noncontextuality inequality.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "A finite preparation bound for Zhang, Ying and Schmid's nonclassicality conjecture",
+      "toolchain": null,
+      "version": 2,
+      "work": "zhang-ying-schmid-finite-preparation-certification"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s6",
+      "contributor": null,
+      "identity": "collected:zhang-ying-schmid-finite-preparation-certification:2:s6",
+      "kind": "paper",
+      "label": "Theorem",
+      "lean_source": {
+        "revision": "5b826473401381d60f84c0102fa3fff96b8903aa",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/5b826473401381d60f84c0102fa3fff96b8903aa/D5/S3/QuantumContext/FinitePreparationCertification.lean"
+      },
+      "lineage": "collected:zhang-ying-schmid-finite-preparation-certification:s6",
+      "macros": {
+        "\\D": "\\mathcal D_d",
+        "\\R": "\\mathbb R",
+        "\\tr": "\\operatorname{Tr}"
+      },
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "zhang-ying-schmid-finite-preparation-certification",
+      "scope": "in_scope",
+      "statement": "For a nonclassical POVM as in Theorem~\\ref{thm:main}, a strictly violated noncontextuality inequality exists with at most $d^2(k-r)+1$ pure preparations. Moreover, $k\\leq\\binom{m}{r-1}$, giving a bound in $d$ and $m$ alone by maximizing $\\binom{m}{r-1}-r$ over $1\\le r\\le m$.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "A finite preparation bound for Zhang, Ying and Schmid's nonclassicality conjecture",
+      "toolchain": null,
+      "version": 2,
+      "work": "zhang-ying-schmid-finite-preparation-certification"
+    }
+  ]
+}
